@@ -55,7 +55,7 @@ export default function About() {
             I enjoy working with data to solve real world problems by combining analytical thinking with practical implementation. From building predictive models and analyzing large datasets to creating interactive dashboards and deploying ML applications, I focus on turning data into meaningful insights and solutions.
           </p>
           <p className="text-gray-600 dark:text-gray-400 leading-relaxed mb-4">
-            My experience includes working as a Data Analyst intern and developing projects across healthcare analytics, business intelligence, and AI driven applications. I have worked with tools like Python, SQL, Power BI, and modern ML frameworks to build end to end solutions.
+            I'm currently a Software Engineering Intern at Valuefy Technologies, shipping production API and validation code, alongside prior experience as a Data Analyst / Data Scientist intern across healthcare analytics, business intelligence, and AI driven applications. I work across Python, SQL, TypeScript/Node.js, Power BI, and modern ML frameworks to build end to end solutions.
           </p>
           <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
             I aim to approach problems with clarity, build scalable solutions, and use data to drive decisions that create real impact.
