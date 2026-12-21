@@ -123,7 +123,7 @@ export const experience = [
 export const projects = [
   {
     title: "CuraSnip",
-    category: "Backend Engineering",
+    category: "Software Engineering",
     featured: true,
     date: "Sep' 26 - Oct' 26",
     image: "/assets/images/curasnip.png",
@@ -145,7 +145,7 @@ export const projects = [
   },
   {
     title: "Pulse",
-    category: "Full-Stack Engineering",
+    category: "Software Engineering",
     featured: false,
     date: "Jan' 26 - Mar' 26",
     image: "/assets/images/pulse.png",

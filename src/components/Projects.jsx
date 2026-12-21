@@ -7,7 +7,7 @@ import { projects } from "../data/portfolioData";
 export default function Projects() {
   const [filter, setFilter] = useState("All");
 
-  const categories = ["All", "Data Science", "Data Analytics", "Machine Learning"];
+  const categories = ["All", "Software Engineering", "Data Science", "Data Analytics", "Machine Learning"];
 
   const filteredProjects = projects.filter(
     (project) => filter === "All" || project.category === filter
