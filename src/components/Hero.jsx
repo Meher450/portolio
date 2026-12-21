@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 import { FaDownload, FaEnvelope } from "react-icons/fa";
 
 const titles = [
+  "Software Engineer",
   "Data Analyst",
   "Machine Learning Engineer",
   "Data Scientist",

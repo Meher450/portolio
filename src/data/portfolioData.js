@@ -26,8 +26,9 @@ export const skills = {
     { name: "C / C++", icon: FaCode , level: "Intermediate" },
     { name: "Java", icon: FaJava , level: "Familiar" },
     { name: "JavaScript", icon: SiJavascript , level: "Intermediate" },
+    { name: "TypeScript", icon: SiJavascript , level: "Intermediate" },
     { name: "HTML & CSS", icon: FaHtml5 , level: "Advanced" },
-    { name: "React", icon: FaReact , level: "Intermediate" },
+    { name: "React / Angular", icon: FaReact , level: "Intermediate" },
   ],
   "Libraries & AI": [
     { name: "Pandas", icon: SiPandas , level: "Expert" },
@@ -56,6 +57,7 @@ export const skills = {
     { name: "SQL & MySQL", icon: FaDatabase , level: "Expert" },
     { name: "REST APIs", icon: FaServer , level: "Intermediate" },
     { name: "Query Optimization", icon: FaCogs , level: "Advanced" },
+    { name: "Node.js / LoopBack / FastAPI", icon: FaServer , level: "Intermediate" },
   ],
   "Tools & Engineering": [
     { name: "GitHub", icon: FaGithub , level: "Advanced" },
@@ -68,6 +70,18 @@ export const skills = {
 };
 
 export const experience = [
+  {
+    role: "Software Engineering Intern",
+    company: "Valuefy Technologies Pvt. Ltd.",
+    period: "Apr' 26 - Present",
+    contributions: [
+      "Developed and extended customer onboarding, investment account creation, order journeys and portfolio-rebalancing flows using Angular, React, TypeScript, and RTK Query",
+      "Engineered a reporting workflow generating Excel/PDF exports with dynamic multi-folio aggregation and privacy-safe handling, using TypeScript, LoopBack, and ExcelJS",
+      "Designed, executed, and validated 578 automated, manual, and hybrid test cases across SIP, Switch, SWP, and STP transaction workflows",
+      "Resolved stale/duplicate hierarchy records and cache invalidation issues across Oracle, MySQL, MSSQL, and Elasticsearch, and mapped 3 previously unavailable REST APIs via Node.js, LoopBack, and RSMQ",
+      "Fixed maker-checker processing, bulk-upload validation, and ETL/auth issues, and remediated 230 security vulnerabilities across 66 dependency packages"
+    ],
+  },
     {
     role: "Data Visualization Intern",
     company: "Infosys Springboard",
@@ -107,6 +121,39 @@ export const experience = [
 ];
 
 export const projects = [
+  {
+    title: "CuraSnip",
+    category: "Software Engineering",
+    featured: true,
+    date: "Sep' 26 - Oct' 26",
+    image: "/assets/images/curasnip.png",
+    description: "A distributed, read-heavy paste-sharing backend applying core distributed-systems patterns: cache-aside caching (Redis in front of PostgreSQL), a hybrid inline/object-storage split for content, and ShedLock-coordinated background jobs safe to run across multiple instances. Implements Resilience4j circuit breakers and retries around Redis/S3-compatible dependencies, atomicity-safe 'burn-after-read' semantics via a single conditional delete, and was load-tested with Grafana k6 at 1,200 reads/s : 12 writes/s.",
+    tech: ["Java 21", "Spring Boot", "PostgreSQL", "Redis", "S3", "Docker"],
+    live: "#",
+    github: "https://github.com/Meher450/curaSnip"
+  },
+  {
+    title: "Vantage Risk",
+    category: "Machine Learning",
+    featured: true,
+    date: "Aug' 26 - Sep' 26",
+    image: "/assets/images/vantage_risk.png",
+    description: "A fraud/risk console for e-commerce merchants, scoring orders for chargeback and return risk through two independently trained XGBoost models with SHAP-based explainability. Covers single-order and batch CSV scoring, automated chargeback-evidence PDF generation, abuse-ring detection via graph clustering (NetworkX), and weekly fraud-spike anomaly detection, with 88 automated pytest tests running in GitHub Actions CI.",
+    tech: ["Python", "FastAPI", "XGBoost", "SHAP", "React", "TypeScript"],
+    live: "https://vantage-risk-delta.vercel.app/",
+    github: "https://github.com/Meher450/vantage-risk"
+  },
+  {
+    title: "Pulse",
+    category: "Software Engineering",
+    featured: false,
+    date: "Jan' 26 - Mar' 26",
+    image: "/assets/images/pulse.png",
+    description: "A full-stack time-tracking and project delivery platform consolidating 9+ domain modules (time entries, projects, tasks, purchase orders, user roles) into a single dashboard. Automates support-ticket sync via the Freshdesk API and APScheduler jobs, adds a manager approval workflow for time entries and real-time purchase-order budget tracking, plus a dark-theme UI redesign prototype and MIS/Excel reporting export.",
+    tech: ["Flask", "PostgreSQL", "SQLAlchemy", "APScheduler", "Jinja2", "Bootstrap 5"],
+    live: "https://meher450.github.io/Pulse/prototype.html",
+    github: "https://github.com/Meher450/Pulse"
+  },
   {
     title: "CuraTech",
     category: "Machine Learning",
@@ -157,7 +204,7 @@ export const projects = [
     featured: false,
     date: "Jun' 23 - Aug' 23",
     image: "/assets/images/smart_waste.png",
-    description: "Created to enhance sustainability efforts, this tool automates waste segregation using computer vision. A CNN model was trained using TensorFlow and PyTorch on over 10,000 images to classify waste, deployed seamlessly via a Streamlit interface for real-time predictions. The project provided critical learning in deep learning fundamentals, image preprocessing, and deploying ML models for practical use.",
+    description: "Created to enhance sustainability efforts, this tool automates waste segregation using computer vision: a PyTorch CNN reached ~92% accuracy on 10,000+ labeled waste images, deployed via a Streamlit interface for real-time predictions. Also includes a Smart Traffic Route Planner using Dijkstra's algorithm and OSMnx + NetworkX, simulating a 1,500+ node road graph and cutting average path length by ~12% vs. baseline shortest-path routing.",
     tech: ["PyTorch", "TensorFlow", "Python", "Streamlit"],
     live: "https://smart-waste-classifier.streamlit.app/",
     github: "https://github.com/Meher450/smart_waste_classifier.git"
@@ -204,7 +251,7 @@ export const certifications = [
 ];
 
 export const education = [
-  { degree: "B.Tech in Computer Science and Engineering", date: "Aug 21 - Present", period: "2021 - Present", institution: "Lovely Professional University", score: "CGPA: 8.80/10" },
+  { degree: "B.Tech in Computer Science and Engineering", date: "Aug 23 - May 27 (Expected)", period: "2023 - 2027", institution: "Lovely Professional University", score: "CGPA: 8.80/10" },
   { degree: "Higher Secondary Education (12th)", date: "Jun 19 - May 21", period: "2019 - 2021", institution: "Sri Shirdi Sai Vidya Niketan", score: "Percentage: 75" },
   { degree: "Secondary Education (10th)", date: "Jun 18 - May 19", period: "2018 - 2019", institution: "Little Paradise High School", score: "Percentage: 100" }
 ];
