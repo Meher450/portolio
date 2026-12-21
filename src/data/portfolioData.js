@@ -126,6 +126,7 @@ export const projects = [
     category: "Backend Engineering",
     featured: true,
     date: "Sep' 26 - Oct' 26",
+    image: "/assets/images/curasnip.png",
     description: "A distributed, read-heavy paste-sharing backend applying core distributed-systems patterns: cache-aside caching (Redis in front of PostgreSQL), a hybrid inline/object-storage split for content, and ShedLock-coordinated background jobs safe to run across multiple instances. Implements Resilience4j circuit breakers and retries around Redis/S3-compatible dependencies, atomicity-safe 'burn-after-read' semantics via a single conditional delete, and was load-tested with Grafana k6 at 1,200 reads/s : 12 writes/s.",
     tech: ["Java 21", "Spring Boot", "PostgreSQL", "Redis", "S3", "Docker"],
     live: "#",
@@ -136,20 +137,22 @@ export const projects = [
     category: "Machine Learning",
     featured: true,
     date: "Aug' 26 - Sep' 26",
+    image: "/assets/images/vantage_risk.png",
     description: "A fraud/risk console for e-commerce merchants, scoring orders for chargeback and return risk through two independently trained XGBoost models with SHAP-based explainability. Covers single-order and batch CSV scoring, automated chargeback-evidence PDF generation, abuse-ring detection via graph clustering (NetworkX), and weekly fraud-spike anomaly detection, with 88 automated pytest tests running in GitHub Actions CI.",
     tech: ["Python", "FastAPI", "XGBoost", "SHAP", "React", "TypeScript"],
     live: "https://vantage-risk-delta.vercel.app/",
     github: "https://github.com/Meher450/vantage-risk"
   },
   {
-    title: "TimeSync",
+    title: "Pulse",
     category: "Full-Stack Engineering",
     featured: false,
     date: "Jan' 26 - Mar' 26",
-    description: "A full-stack responsibility and workflow management platform delivering 23 features end-to-end, including multi-user task assignment, Kanban-style workflows, recurring tasks, role-based access control, comments and mentions. Automates notifications across 5 channels and adds workload-visibility tools such as an executive dashboard and team workload heatmap.",
-    tech: ["Flask", "PostgreSQL", "SQLAlchemy", "JavaScript", "Jinja"],
-    live: "#",
-    github: "https://github.com/Meher450/TimeSync"
+    image: "/assets/images/pulse.png",
+    description: "A full-stack time-tracking and project delivery platform consolidating 9+ domain modules (time entries, projects, tasks, purchase orders, user roles) into a single dashboard. Automates support-ticket sync via the Freshdesk API and APScheduler jobs, adds a manager approval workflow for time entries and real-time purchase-order budget tracking, plus a dark-theme UI redesign prototype and MIS/Excel reporting export.",
+    tech: ["Flask", "PostgreSQL", "SQLAlchemy", "APScheduler", "Jinja2", "Bootstrap 5"],
+    live: "https://meher450.github.io/Pulse/prototype.html",
+    github: "https://github.com/Meher450/Pulse"
   },
   {
     title: "CuraTech",
